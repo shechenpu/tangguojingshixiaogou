@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>网站</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+        }
+        .dog{
+            width: 7px;
+            height: auto;
+            background-color: rgb(12, 11, 9);
+        }
+        #zhiyin{
+            font-size:40px ;
+            font-weight:10px ;
+            /* background-color: aqua; */
+            font-family: 微软雅黑;
+            color: rgb(0, 0, 0);
+            text-align: center;
+        }
+        .box1{
+            width: 600px;
+            height: 500px;
+            /* background-color: #ccf9e6; */
+            flex: 1;
+            /* display: flex; */
+            margin: auto;
+            
+        }
+          
+        #ji{
+            margin: auto;
+            width: 286px;
+            height: px;
+        }
+        #dog{
+            font-size:60px ;
+            text-align: center;
+
+        }
+
+        #gd{
+            margin: auto;
+            border: 2px solid #000;
+            border-radius: 8px;
+            padding-left: 38%;
+        }
+    
+        .xiaogou{
+        width: 230px;            
+        height: 290px;
+        /* background-color: aqua; */
+        margin: auto;
+        }
+        /* 图片 */
+        .xiaogou_data{
+            width: 100%;
+            height: 100%;
+        }
+
+        .od{
+            width: 170px;
+            height: 110px;
+            /* background-color: blue; */
+            margin: auto;
+            
+        }
+        .od1{
+            width: 100%;
+            height: 100%;
+            border-radius: 16px;
+            border: 2px solid #597fd7;
+        }
+        .od1:hover{
+            color: #9ef02b;
+            background-color: rgb(197, 15, 15);
+        }
+
+        /* 输入框 */
+        #srk{
+            font-size: 30px;
+            font-weight: 700;
+            color: #ff0000;
+            font-family: 宋体;
+            text-align: center;
+        }
+
+        .srk1{
+            width: 500px;
+            height: 100px;
+            /* background-color: #9ef02b; */
+            margin: auto;
+        }
+        .srk_data{
+            width: 100%;
+            height: 100%;
+            border-radius: 25px;
+        }
+
+
+        /* 3张狗图片 */
+        /* 文字部分 */
+        #dog1_data{
+            font-size: 70px;
+            font-weight: 70px;
+            font-family: 楷体;
+            text-align: center;
+        }
+
+        #dog2_data{
+            font-size: 70px;
+            font-weight: 70px;
+            font-family: 楷体;
+            text-align: center;
+        }
+
+        #dog3_data{
+            font-size: 70px;
+            font-weight: 70px;
+            font-family: 楷体;
+            text-align: center;
+        }
+        /* 父盒子 */
+        .dog1{
+            width: 200px;
+            height: 200px;
+            /* background-color: rgb(38, 113, 180); */
+            margin: auto;
+        }
+
+         .dog2{
+            width: 200px;
+            height: 200px;
+            /* background-color: rgb(33, 165, 24); */
+            margin: auto;
+        }
+
+         .dog3{
+            width: 200px;
+            height: 200px;
+            /* background-color: rgb(180, 38, 126); */
+            margin: auto;
+        }
+        /* 图片 */
+        .dog_dog1_data{
+            width: 100%;
+            height: 100%;
+            border-radius: 20px;
+        }
+
+        .dog_dog2_data{
+            width: 100%;
+            height: 100%;
+            border-radius: 20px;
+        }
+
+        .dog_dog3_data{
+            width: 100%;
+            height: 100%;
+            border-radius: 20px;
+        }
+
+         /* 日期时间 */
+        #showTime{
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+
+        }
+    </style>
+</head>
+<body>
+    <!-- 鸡部分 -->
+   <div class="kun"></div>
+   <div id="zhiyin">只因</div>
+   <div id="ji"><img src="kun.jpg" alt="加载中" width="300" height="300"></div>
+
+   <!-- 唐国经图片部分 -->
+   <div id="dog">小狗</div>
+    <div class="box1">
+        <div class="xiaogou">
+            <img src="xiaogou.png" alt="小狗消失了" class="xiaogou_data">
+        </div>
+        <!-- 按钮 -->
+        <div class="od" ><a href=" ">
+            <button class="od1" onclick="changeclo">点击看唐国经</button></a >
+        </div>
+    </div>
+        
+   <br>
+   <!-- 狗叼图片 -->
+   <div id="gd"><img src="tupian1.png" alt="11" width="400" height="300"></div>
+
+   <!-- 输入框 -->
+    <div id="srk">请输入狗的名字</div>
+   <div class="srk1">
+        <input type="text" class="srk_data" placeholder="提示：唐国经">
+    </div>
+   <!-- 3张狗图片 -->
+   <div id="dog1_data">乖狗唐国经</div>
+   <div class="dog1">
+    <img src="dog1.png" alt="" width="200" height="200" class="dog_dog1_data">
+</div>
+    <div id="dog2_data">愤怒唐国经</div>
+   <div class="dog2">
+    <img src="dog2.png" alt="" width="200" height="200" class="dog_dog2_data">
+</div>
+    <div id="dog3_data">唐国经闭嘴</div>
+   <div class="dog3">
+    <img src="dog3.png" alt="" width="200" height="200" class="dog_dog3_data">
+</div>
+    
+    <!-- 日期时间 -->
+   <div id="showTime" style="
+  background:#b0c4c4;
+  padding:12px 25px;
+  border-radius:12px;
+  font-size:18px;
+  color:#000000;
+  text-align:center;
+  display:inline-block;
+  box-shadow:0 2px 5px rgba(0,0,0,0.1);
+"></div>
+
+<script>
+function getTime() {
+  let now = new Date();
+  let week = ["星期日","星期一","星期二","星期三","星期四","星期五","星期六"][now.getDay()];
+  let y = now.getFullYear();
+  let m = String(now.getMonth()+1).padStart(2,0);
+  let d = String(now.getDate()).padStart(2,0);
+  let h = String(now.getHours()).padStart(2,0);
+  let mi = String(now.getMinutes()).padStart(2,0);
+  let s = String(now.getSeconds()).padStart(2,0);
+  
+  let str = `${y}-${m}-${d} ${week} ${h}:${mi}:${s}`;
+  document.getElementById('showTime').innerText = str;
+}
+getTime();
+setInterval(getTime,1000);
+
+
+</script> 
+   
+</body>
+</html>
